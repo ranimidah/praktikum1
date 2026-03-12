@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Praktikum 1</string>
+    <string name="button_input">Tambah</string>
+    <string name="input_placeholder">Tambah data</string>
+</resources>
